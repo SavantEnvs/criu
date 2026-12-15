@@ -1,0 +1,9 @@
+project: savantenvs/criu
+target: criu-config
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/criu-config/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/criu-config --config @@ check
+    timeout: 5

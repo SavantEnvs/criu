@@ -1,0 +1,6 @@
+# Build context for mayhem/Dockerfile: the full repo incl. .git, minus local build output.
+mayhem/out/
+**/*.o
+**/*.a
+**/*.d
+!mayhem/compel-host-bin/testsuite/*.o

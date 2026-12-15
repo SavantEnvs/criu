@@ -1,0 +1,6 @@
+project: savantenvs/criu
+target: criu-set-parent-images
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_criu_set_parent_images
+    libfuzzer: true
