@@ -1,0 +1,9 @@
+project: savantenvs/criu
+target: criu-swrk
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/criu-swrk/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/criu-swrk @@
+    timeout: 5

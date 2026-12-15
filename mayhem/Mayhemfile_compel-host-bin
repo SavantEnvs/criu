@@ -1,0 +1,9 @@
+project: savantenvs/criu
+target: compel-host-bin
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/compel-host-bin/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/compel-host-bin -f @@ -o out.h -p pre hgen
+    timeout: 5
